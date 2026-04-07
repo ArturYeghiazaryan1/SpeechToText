@@ -53,5 +53,5 @@ Numbers_Speech is a Python project that recognizes spoken digits (0-9) from audi
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/AlbertZaqaryan/Numbers_Speech.git
+   git clone https://github.com/ArturYeghiazaryan1/SpeechToText.git
    cd Numbers_Speech
